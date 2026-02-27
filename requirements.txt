@@ -1,0 +1,20 @@
+# Core notebook environment
+jupyter
+ipykernel
+
+# Numerical computing
+numpy
+pandas
+
+# NLP and ML
+scikit-learn
+nltk
+gensim
+
+# Visualization
+matplotlib
+
+torch
+tqdm
+
+regex
